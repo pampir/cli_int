@@ -1,0 +1,4 @@
+D:/cli_int/build/CMakeFiles/ALL_BUILD.dir
+D:/cli_int/build/CMakeFiles/ZERO_CHECK.dir
+D:/cli_int/build/src/CMakeFiles/MyAppCliLib.dir
+D:/cli_int/build/src/CMakeFiles/MyApp.dir

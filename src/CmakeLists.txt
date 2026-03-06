@@ -1,0 +1,16 @@
+add_library(MyAppCliLib STATIC
+    cli.cpp
+    calculator.cpp
+)
+
+target_include_directories(MyAppCliLib PUBLIC
+    ${CMAKE_SOURCE_DIR}/include
+)
+
+add_executable(MyApp
+    main.cpp
+)
+
+target_link_libraries(MyApp PRIVATE
+    MyAppCliLib
+)
