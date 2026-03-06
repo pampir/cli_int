@@ -1,8 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"D:/cli_int/build/cmake_install.cmake",
-		"D:/cli_int/build/src/cmake_install.cmake"
-	],
-	"Parallel" : false
-}
